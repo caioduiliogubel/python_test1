@@ -54,6 +54,12 @@ Run the application:
 python run.py
 ```
 
+Set the logging level when needed:
+
+```bash
+python run.py --log-level DEBUG
+```
+
 Or run the package module directly:
 
 ```bash
